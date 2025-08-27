@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Unit test / coverage reports
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# ---- IDEs / Editors ----
+# PyCharm
+.idea/
+# VSCode
+.vscode/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db

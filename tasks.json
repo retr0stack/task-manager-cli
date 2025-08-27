@@ -1,0 +1,82 @@
+[
+  {
+    "id":1,
+    "title":"Buy groceries",
+    "description":"Milk, Bread, Eggs, Fruits",
+    "priority":"high",
+    "due":"2025-03-01",
+    "done":false
+  },
+  {
+    "id":2,
+    "title":"Finish project report",
+    "description":"Complete the final draft and send to manager",
+    "priority":"high",
+    "due":"2025-03-05",
+    "done":false
+  },
+  {
+    "id":3,
+    "title":"Workout session",
+    "description":"Leg day at the gym",
+    "priority":"medium",
+    "due":"2025-03-02",
+    "done":true
+  },
+  {
+    "id":4,
+    "title":"Call parents",
+    "description":"Weekly check-in with mom and dad",
+    "priority":"low",
+    "due":"2025-03-03",
+    "done":false
+  },
+  {
+    "id":5,
+    "title":"Prepare presentation",
+    "description":"Slides for the Monday meeting",
+    "priority":"high",
+    "due":"2025-03-04",
+    "done":false
+  },
+  {
+    "id":6,
+    "title":"Clean the house",
+    "description":"Bathroom",
+    "priority":"medium",
+    "due":"2025-03-06",
+    "done":false
+  },
+  {
+    "id":7,
+    "title":"Book dentist appointment",
+    "description":"Routine check-up and cleaning",
+    "priority":"low",
+    "due":"2025-03-10",
+    "done":true
+  },
+  {
+    "id":8,
+    "title":"Read book",
+    "description":"Finish reading 'Atomic Habits'",
+    "priority":"low",
+    "due":"2025-03-15",
+    "done":false
+  },
+  {
+    "id":9,
+    "title":"Plan weekend trip",
+    "description":"Check train schedules and book tickets",
+    "priority":"medium",
+    "due":"2025-03-08",
+    "done":false
+  },
+  {
+    "id":10,
+    "title":"Update resume",
+    "description":"Add new project experience",
+    "priority":"high",
+    "due":"2025-03-12",
+    "done":false
+  }
+]
